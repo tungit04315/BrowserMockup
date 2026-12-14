@@ -87,5 +87,6 @@ window.DESIGN_FILES = [
     "xaydung_nguyentongngoc_0698826_t4.png",
     "xaydung_nguyenvandat_0079225.png",
     "xaydung_vedoras_0664826.png",
-    "xaydung_vuthuthuy_1162725w.png"
+    "xaydung_vuthuthuy_1162725w.png",
+    "eliteid.png"
 ];
